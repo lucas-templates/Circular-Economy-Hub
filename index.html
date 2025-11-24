@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circular Economy Hub - Closing the Loop on Business Waste</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <p class="mb-0"><i class="fas fa-recycle me-2"></i>Turn your waste into another company's resource.</p>
+                </div>
+                <div class="col-md-4 text-end">
+                    <a href="#partnerships" class="btn btn-sm btn-outline-light">Find Partners</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 50 10 Q 80 20 90 50 Q 80 80 50 90 Q 20 80 10 50 Q 20 20 50 10" 
+                              fill="none" stroke="#FF8F00" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M 50 10 L 50 30 M 90 50 L 70 50 M 50 90 L 50 70 M 10 50 L 30 50" 
+                              stroke="#0097A7" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="50" cy="50" r="8" fill="#FF8F00"/>
+                    </svg>
+                    <span class="brand-text">Circular Economy Hub</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#flow-map">Material Flow</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#partnerships">Partnerships</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Closing the Loop on Business Waste</h1>
+                    <p class="hero-subtitle">Connect with businesses to transform waste streams into valuable resources. Build sustainable partnerships that benefit your bottom line and the planet.</p>
+                    <div class="hero-buttons mt-4">
+                        <a href="#flow-map" class="btn btn-primary btn-lg me-3">Explore Material Flow</a>
+                        <a href="#partnerships" class="btn btn-outline-primary btn-lg">Find Your Match</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div id="material-flow-map" class="material-flow-container">
+                        <!-- Material flow map will be rendered here by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Material Flow Map Section -->
+    <section id="flow-map" class="flow-map-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Interactive Material Flow Map</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="flow-map-interactive" id="interactive-flow-map">
+                        <!-- Interactive map will be rendered here -->
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-3 text-center mb-3">
+                    <div class="flow-stat">
+                        <i class="fas fa-building fa-2x mb-2"></i>
+                        <h4 id="business-count">0</h4>
+                        <p>Connected Businesses</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center mb-3">
+                    <div class="flow-stat">
+                        <i class="fas fa-exchange-alt fa-2x mb-2"></i>
+                        <h4 id="exchange-count">0</h4>
+                        <p>Active Exchanges</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center mb-3">
+                    <div class="flow-stat">
+                        <i class="fas fa-leaf fa-2x mb-2"></i>
+                        <h4 id="waste-reduced">0</h4>
+                        <p>Tons Waste Reduced</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center mb-3">
+                    <div class="flow-stat">
+                        <i class="fas fa-handshake fa-2x mb-2"></i>
+                        <h4 id="partnerships-count">0</h4>
+                        <p>Partnerships Formed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partnership Matching Section -->
+    <section id="partnerships" class="partnerships-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Find Your Perfect Partnership Match</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="matching-card">
+                        <h3><i class="fas fa-search me-2"></i>What are you looking for?</h3>
+                        <form id="partnership-form">
+                            <div class="mb-3">
+                                <label for="business-type" class="form-label">Business Type</label>
+                                <select class="form-select" id="business-type" required>
+                                    <option value="">Select your business type</option>
+                                    <option value="manufacturing">Manufacturing</option>
+                                    <option value="retail">Retail</option>
+                                    <option value="food">Food & Beverage</option>
+                                    <option value="construction">Construction</option>
+                                    <option value="technology">Technology</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="waste-type" class="form-label">Waste Type</label>
+                                <select class="form-select" id="waste-type" required>
+                                    <option value="">Select waste type</option>
+                                    <option value="organic">Organic Waste</option>
+                                    <option value="plastic">Plastic</option>
+                                    <option value="metal">Metal</option>
+                                    <option value="paper">Paper & Cardboard</option>
+                                    <option value="electronic">Electronic Waste</option>
+                                    <option value="textile">Textile</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="match-type" class="form-label">I want to</label>
+                                <select class="form-select" id="match-type" required>
+                                    <option value="">Select option</option>
+                                    <option value="offer">Offer my waste</option>
+                                    <option value="need">Need resources</option>
+                                    <option value="both">Both</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Find Matches</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="matching-results" id="matching-results">
+                        <div class="results-placeholder">
+                            <i class="fas fa-handshake fa-3x mb-3"></i>
+                            <h4>Start Your Search</h4>
+                            <p>Fill out the form to find businesses that match your needs. Our smart matching algorithm will connect you with the perfect partners.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title mb-4">About Circular Economy Hub</h2>
+                    <p class="lead">We're building a smarter, more sustainable future by connecting businesses in a circular economy network. Every waste stream is a potential resource for another company.</p>
+                    <div class="row mt-5">
+                        <div class="col-md-4 mb-4">
+                            <div class="feature-box">
+                                <i class="fas fa-globe fa-3x mb-3"></i>
+                                <h4>Sustainable Impact</h4>
+                                <p>Reduce waste and carbon footprint through smart resource exchange.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="feature-box">
+                                <i class="fas fa-chart-line fa-3x mb-3"></i>
+                                <h4>Cost Savings</h4>
+                                <p>Turn waste disposal costs into revenue opportunities.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="feature-box">
+                                <i class="fas fa-network-wired fa-3x mb-3"></i>
+                                <h4>Smart Matching</h4>
+                                <p>AI-powered algorithms connect you with the right partners.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Bar -->
+    <footer class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Circular Economy Hub. Developed by <a href="https://rivertheme.com/" target="_blank" class="copyright-link">RiverTheme</a></p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="social-link me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
